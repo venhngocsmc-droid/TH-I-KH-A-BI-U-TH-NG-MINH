@@ -1,2 +1,2 @@
-# TH-I-KH-A-BI-U-TH-NG-MINH
+# THOI KHOA BIEU THONG MINH
 tkb-thongminh
